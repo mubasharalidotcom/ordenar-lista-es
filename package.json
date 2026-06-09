@@ -1,0 +1,22 @@
+{
+  "name": "ordenar-lista-es",
+  "version": "1.0.0",
+  "description": "Biblioteca ligera para ordenar listas en español (orden alfabético, numérico, aleatorio y longitud).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "keywords": [
+    "ordenar-lista",
+    "orden-alfabetico",
+    "ordenar-palabras",
+    "ordenar",
+    "lista",
+    "español",
+    "abc",
+    "sort"
+  ],
+  "author": "Mubashar Ali",
+  "license": "ISC",
+  "homepage": "https://ordenarlista.com"
+}
